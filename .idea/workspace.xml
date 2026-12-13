@@ -1,19 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="e85768f8-cd0f-453d-b5bc-d0831c28e2f1" name="Changes" comment="" />
+    <list default="true" id="e85768f8-cd0f-453d-b5bc-d0831c28e2f1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/generation/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/generation/map_generator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/generation/maze_generator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/generation/solvability.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/comparison_screen.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/game_screen.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/menu.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/sprites.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/victory_screen.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/helpers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/sound.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Treasure_Hunt_Game.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Treasure_Hunt_Game.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Scripts/_overlapped.pyd" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Scripts/_overlapped.pyd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/algorithms/astar.py" beforeDir="false" afterPath="$PROJECT_DIR$/algorithms/astar.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/algorithms/base.py" beforeDir="false" afterPath="$PROJECT_DIR$/algorithms/base.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/algorithms/bfs.py" beforeDir="false" afterPath="$PROJECT_DIR$/algorithms/bfs.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/algorithms/dfs.py" beforeDir="false" afterPath="$PROJECT_DIR$/algorithms/dfs.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/algorithms/dijkstra.py" beforeDir="false" afterPath="$PROJECT_DIR$/algorithms/dijkstra.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/algorithms/greedy.py" beforeDir="false" afterPath="$PROJECT_DIR$/algorithms/greedy.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/algorithms/heuristics.py" beforeDir="false" afterPath="$PROJECT_DIR$/algorithms/heuristics.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/algorithms/registry.py" beforeDir="false" afterPath="$PROJECT_DIR$/algorithms/registry.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/algorithms/ucs.py" beforeDir="false" afterPath="$PROJECT_DIR$/algorithms/ucs.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/game_state.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/game_state.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/grid.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/grid.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/level.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/level.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/level_builder.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/level_builder.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/terrain.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/terrain.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/animator.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/animator.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/compare_chart.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/compare_chart.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/hud.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/hud.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/renderer.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/renderer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/colors.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/colors.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/maze_generator.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/scoring.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;WalterWhite62&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/WalterWhite62/Treasure_Hunt_Game.git&quot;,
+    &quot;accountId&quot;: &quot;2888401d-e9b8-4f59-9ea7-3d8850a4ee65&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="3Mr7KlE09ymitC2rqR7DaT6dc13" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -21,7 +84,10 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master"
   }
 }]]></component>
